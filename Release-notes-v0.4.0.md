@@ -63,11 +63,13 @@ Für jeden auf dem Knoten betreuten Contractor wird nun ein weiteres Unterverzei
 /data/staging/<contractor_name>       <- Ein Institutionsname
 /data/staging/<contractor_name>       <- Ein anderer Institutionsname
 </pre>
+
 Das Protokoll funktioniert so, dass Dateien in die entsprechenden Ordner hineingemoved (! NICHT COPIED ! ) werden. Im Falle der DA-WEB gestützten Lösung funktioniert dies automatisch. Der Pfad zu der Staging Area muss später in die ContentBroker-Konfigurationsdatei (siehe unten) eingetragen werden.
 
-*Achtung:* Der Konvention halber sollten die verwendeten <contractor_name> den innerhalb des DA-NRW festgelegten Kontraktornamen entsprechen. Für jede Institution sollte ein eindeutiger Name bestehen. Über einen entsprechend benamten Unterordner unterhalb der Staging Area werden die Pakete den jeweiligen Contractoren vom ContentBroker zugeordnet. Gerade bei automatisierten Skripten zum Ingest (wenn die DA-WEB Lösung umgangen wird) ist darauf zu achten, dass die Pakete des jeweiligen Kontraktors im richtigen Stage-Ordner landen, um die richtige Kontraktorzuordnung zu gewährleisten.
+**Achtung:** Der Konvention halber sollten die verwendeten <contractor_name> den innerhalb des DA-NRW festgelegten Kontraktornamen entsprechen. Für jede Institution sollte ein eindeutiger Name bestehen. Über einen entsprechend benamten Unterordner unterhalb der Staging Area werden die Pakete den jeweiligen Contractoren vom ContentBroker zugeordnet. Gerade bei automatisierten Skripten zum Ingest (wenn die DA-WEB Lösung umgangen wird) ist darauf zu achten, dass die Pakete des jeweiligen Kontraktors im richtigen Stage-Ordner landen, um die richtige Kontraktorzuordnung zu gewährleisten.
 
 ### ContentBroker updaten
+
 * ContentBroker stoppen mit ./ContentBroker_stop.sh
 * Backup mindestens des conf-Verzeichnisses unterhalb des ContentBrokers vornehmen.
 * Die ContentBroker Appliance von https://da-nrw.hki.uni-koeln.de/appliance/appliance-v0.4.0.0-Echtz.tar.gz herunterladen.
