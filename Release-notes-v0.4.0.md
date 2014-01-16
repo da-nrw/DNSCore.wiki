@@ -58,6 +58,7 @@ Zunächst kann hier zum Testen ein beliebiger Ordner ausgewählt werden. In der 
 
 Es kann also beispielsweise ein Verzeichnis nach dem Muster /data/staging/ angelegt werden. 
 Für jeden auf dem Knoten betreuten Contractor wird nun ein weiteres Unterverzeichnis angelegt:
+
 <pre>
 /data/staging/
 /data/staging/<contractor_name>       <- Ein Institutionsname
