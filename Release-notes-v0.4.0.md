@@ -37,18 +37,18 @@ Die neue Version beinhaltet folgende Features:
 
 ### iRODS patchen
 
-> # iRODS Backup
-> # iRODS stoppen. (irodsctl stop)
-> # iRODS-Patches einspielen (3 Stück) gem. den Anleitungen unter:
+* iRODS Backup
+* iRODS stoppen. (irodsctl stop)
+* iRODS-Patches einspielen (3 Stück) gem. den Anleitungen unter:
 https://www.irods.org/index.php/iRODS_3.2_Patch_2
 (Patch 2,3 sind noch nicht erforderlich, da TDS und GSI noch nicht im Einsatz)
 (Hinweis: auf Solaris gpatch) 'patch -p1 < YourFileName', bzw. Dateien austauschen 
-> # iRODS neu bauen (make)
-> # iRODS Server Rules und Client Rules installieren: https://da-nrw.hki.uni-koeln.de/appliance/danrw-iRODS-0.4.0.tar im Verzeichnis iRODS auspacken.
-># Prüfung, ob danrw.re im Verzeichnis server/config/reConfigs überschrieben wurde.    
-> # iRODS starten. (irodsctl start)
-> # iRODS testen. (ils)
-> # Wenn Sie WebDAV oder interne Abgabemechanismen verwenden, können Sie DAVis zurückbauen. Bitte dann DAVis nicht mehr automatisch bei Systemstart starten lassen. Server /etc/init.d/davis stop ! Bitte noch nicht löschen.
+* iRODS neu bauen (make)
+* iRODS Server Rules und Client Rules installieren: https://da-nrw.hki.uni-koeln.de/appliance/danrw-iRODS-0.4.0.tar im Verzeichnis iRODS auspacken.
+* Prüfung, ob danrw.re im Verzeichnis server/config/reConfigs überschrieben wurde.    
+* iRODS starten. (irodsctl start)
+* iRODS testen. (ils)
+* Wenn Sie WebDAV oder interne Abgabemechanismen verwenden, können Sie DAVis zurückbauen. Bitte dann DAVis nicht mehr automatisch bei Systemstart starten lassen. Server /etc/init.d/davis stop ! Bitte noch nicht löschen.
 
 
 ### Interne Anlieferungsschnittstelle des ContentBrokers aufsetzen
