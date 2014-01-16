@@ -1,0 +1,17 @@
+This page is under construction.
+
+h1. Neues Release (063) der DA-NRW Software Suite
+
+* Konzept der Blocking Actions eingeführt
+* Xpath Bugfix
+* UserExceptions
+* Mehr black-box Akzeptanztests
+* DAWeb: Update auf grails 2.2.4
+* DAWeb: CBTalk, Steuerung des CB über die Webapp
+* CBTalk.sh: das frühere eigenständige Projekt cbTalk wurde aufgelöst, ein neuer Connector wird benutzt, um Kommandos an den laufenden CB zu senden. 
+* ActiveMQ wird jetzt zur Kommunikation mit dem CB eingesetzt.
+* Retrieval Requests sind jetzt auch mittels Http JSON Request (POST) erstellbar, dadurch können Fachanwendungen automatisiert Retrievalanfragen erzeugen.
+* Der Namespace der systemseitig erstellten URN ist jetzt über die config.properties einstellbar.
+* Automatischer Rollback bei Fehlern in der ConvertAction und der CreatePremisAction
+
+* cb.urnNameSpace=urn:nbn:de:danrw
