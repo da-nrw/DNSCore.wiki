@@ -13,3 +13,19 @@ This page is under construction. When the version is to be released, this text g
 * Automatischer Rollback bei Fehlern in der ConvertAction und der CreatePremisAction
 
 * cb.urnNameSpace=urn:nbn:de:danrw
+
+# Installation des CB
+
+```
+* Das deliverable.tar für diese Version (anhehängt auf dieser Seite) herunterladen.
+* Lokal unter /tmp ablegen
+* cd /tmp
+* tar xf deliverable.tar
+* cd installation
+* ./install.sh CBInstallDir
+```
+
+# Installation der DA-Web
+
+
+
