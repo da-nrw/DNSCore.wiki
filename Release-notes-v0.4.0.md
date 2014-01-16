@@ -68,12 +68,12 @@ Das Protokoll funktioniert so, dass Dateien in die entsprechenden Ordner hineing
 *Achtung:* Der Konvention halber sollten die verwendeten <contractor_name> den innerhalb des DA-NRW festgelegten Kontraktornamen entsprechen. Für jede Institution sollte ein eindeutiger Name bestehen. Über einen entsprechend benamten Unterordner unterhalb der Staging Area werden die Pakete den jeweiligen Contractoren vom ContentBroker zugeordnet. Gerade bei automatisierten Skripten zum Ingest (wenn die DA-WEB Lösung umgangen wird) ist darauf zu achten, dass die Pakete des jeweiligen Kontraktors im richtigen Stage-Ordner landen, um die richtige Kontraktorzuordnung zu gewährleisten.
 
 ### ContentBroker updaten
-> * ContentBroker stoppen mit ./ContentBroker_stop.sh
-> * Backup mindestens des conf-Verzeichnisses unterhalb des ContentBrokers vornehmen.
-> * Die ContentBroker Appliance von https://da-nrw.hki.uni-koeln.de/appliance/appliance-v0.4.0.0-Echtz.tar.gz herunterladen.
+* ContentBroker stoppen mit ./ContentBroker_stop.sh
+* Backup mindestens des conf-Verzeichnisses unterhalb des ContentBrokers vornehmen.
+* Die ContentBroker Appliance von https://da-nrw.hki.uni-koeln.de/appliance/appliance-v0.4.0.0-Echtz.tar.gz herunterladen.
 * Entpacken im ContentBroker-Verzeichnis.
  Die Appliance enthält die Dateien ContentBroker.jar, cbTalk.jar, conf/beans.xml, conf/logback.xml sowie den Ordner jhove. Vorhandene Dateien sollen beim Entpacken durch deren neuere Versionen ersetzt werden!
-> # Anpassungen in der config.properties vornehmen. Achtung, bitte abschließende / bei einigen Einträgen beachten und imitieren.
+* Anpassungen in der config.properties vornehmen. Achtung, bitte abschließende / bei einigen Einträgen beachten und imitieren.
 
 <pre>
  cb.serverSocketNumber=4455                                        <- Nur zur internen Kommunikation auf dem Server selbst verwendeter Port
@@ -89,12 +89,12 @@ Das Protokoll funktioniert so, dass Dateien in die entsprechenden Ordner hineing
 
 ### Funktionstest und Troubleshooting
 
-> * *Funktionstest*
->> ContentBroker starten mit ./ContentBroker_start.sh
->> Logs auswerten unter <content_broker_home>/log/contentbroker.log
+* **Funktionstest**
+** ContentBroker starten mit ./ContentBroker_start.sh
+** Logs auswerten unter <content_broker_home>/log/contentbroker.log
 
-> * *Troubleshooting:* 
->> Eventuell kann es Probleme mit den Konfigurationsdateien wegen XSD-Schemavalidierungen geben, die auf Resourcen außerhalb (www) verweisen. In diesem Falle müssen die Referenzen auf diese Schemata auf lokale Referenzen umgebogen werden. Hierzu müssten zunächst einmal die Header der nun überschriebenen conf/logback.xml sowie conf/beans.xml mit den gebackuppten Versionen verglichen und dann eventuell angepasst werden.
+* **Troubleshooting:** 
+Eventuell kann es Probleme mit den Konfigurationsdateien wegen XSD-Schemavalidierungen geben, die auf Resourcen außerhalb (www) verweisen. In diesem Falle müssen die Referenzen auf diese Schemata auf lokale Referenzen umgebogen werden. Hierzu müssten zunächst einmal die Header der nun überschriebenen conf/logback.xml sowie conf/beans.xml mit den gebackuppten Versionen verglichen und dann eventuell angepasst werden.
 
 ## Erweiterte Installation - Die neue Anlieferungsschnittstelle
 
