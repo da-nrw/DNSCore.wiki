@@ -1,7 +1,5 @@
 This page is under construction. When the version is to be released, this text gets attached to the version.
 
-# Neues Release (063) der DA-NRW Software Suite
-
 * Konzept der Blocking Actions eingeführt
 * Xpath Bugfix
 * UserExceptions
