@@ -1,5 +1,3 @@
-# Neues Release (060) der DA-NRW Software Suite (DNS)
-
 Liebe Administratoren, liebe Betreiber, liebe Interessierte,
 
 wir sind stolz, Ihnen die neue Version der DNS (DA-NRW Software Suite) zur Verfügung stellen zu können. Sowohl die Menge als auch die Qualität der Änderungen haben uns dazu bewogen, die Versionsnummer von 0.5.2 auf 0.6.0 anzuheben.
