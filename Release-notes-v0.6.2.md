@@ -1,4 +1,4 @@
-h1. Neues Release (062) der DA-NRW Software Suite
+# Neues Release (062) der DA-NRW Software Suite
 
 Liebe Administratoren, liebe Betreiber, liebe Interessierte,
 
@@ -12,7 +12,7 @@ Verfahren verwendet wird.
 In der Betriebsinfrastruktur haben wir uns dem Datenbank Session Management zugewendet, um die Zugriffe 
 auf die Object-DB effizienter zu handhaben, insbesondere werden Verbindungsabbrüche durch Firewalls erkannt.
 
-h2. Features
+## Features
 
 
 * Zur weiteren Abstraktion vom konkreten Gridsystem (z.Zt. iRODS) wurde eine abstrakte "GridFacade" eingeführt, deren konkrete Instanz über eine 
@@ -30,7 +30,7 @@ Konfiguration angegeben werden kann.
 
 Folgende Anleitung berücksichtigt eine Installationsanleitung auf Basis einer Version 0.6.1.
 
-h2. Installation des CB
+## Installation des CB
 
 * Eine Sicherheitskopie des alten ContentBrokers machen
 * Den ContentBroker herunterfahren (./ContentBroker_stop.sh)
@@ -49,7 +49,7 @@ h2. Installation des CB
 * Warten auf die Message "ContentBroker is up and running"
 * Abrechen mit CTRL-C. Der ContentBroker läuft nun
 
-h2. Installation der DA-Web 
+## Installation der DA-Web 
 
 Mit dieser Version der DA-Web können Sie vollständig frei alle Parameter ändern. Bisher war dies in Bezug auf die Object-DB 
 nicht möglich. Damit ist die Verwendung der DA-Web in einem eigenen Integrations/Testgrid an Ihrem Knotenstandort möglich. 
@@ -116,7 +116,7 @@ ACHTUNG: die Verschlüsselung ist nicht identisch zu bereits vorliegenden Passw�
 * Restart Tomcat
 * Versuchen Sie einen Login
 
-h2. Installation des SIP-Builders
+## Installation des SIP-Builders
 
 * Neue Version des SIP-Builders "hier":http://www.danrw.de/software/SipBuilder.zip herunterladen
 * zip-Datei entpacken
