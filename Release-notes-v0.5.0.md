@@ -29,10 +29,10 @@ Die neue Version beinhaltet folgende Features:
 1. Verschlüsseltes Passwort für die Datenverbindung in conf/hibernateCentralDB.cfg eintragen (wird per Mail verschickt)
 1. Verschlüsselte Passwörter für properties irods.password und fedora.password in die conf/properties eintragen 
 1. Ins ContentBroker-Unterverzeichnis "jhove" wechseln
-1.1 Falls noch nicht existent, das Verzeichnis "temp" mit Lese- und Schreibrechten für User irods anlegen
-1.1 Im Skript "jhove" im Unterordner jhove den Pfad JHOVE_HOME auf den absoluten Pfad zum Ordner "jhove" setzen
-1.1 Rechte zur Ausführung des Skripts "jhove" für den User irods setzen
-1.1 In conf/jhove.conf ein Element <jhoveHome> _absolutePathToJhove_ </jhoveHome> eintragen
+1.1. Falls noch nicht existent, das Verzeichnis "temp" mit Lese- und Schreibrechten für User irods anlegen
+1.1. Im Skript "jhove" im Unterordner jhove den Pfad JHOVE_HOME auf den absoluten Pfad zum Ordner "jhove" setzen
+1.1. Rechte zur Ausführung des Skripts "jhove" für den User irods setzen
+1.1. In conf/jhove.conf ein Element <jhoveHome> _absolutePathToJhove_ </jhoveHome> eintragen
 1. In der "config.properties" die beiden jhove-Einträge löschen und überprüfen,ob
 die folgenden Einträge gesetzt sind:
 <pre>
