@@ -60,11 +60,9 @@ Es kann also beispielsweise ein Verzeichnis nach dem Muster /data/staging/ angel
 Für jeden auf dem Knoten betreuten Contractor wird nun ein weiteres Unterverzeichnis angelegt:
 
 ```
-
 /data/staging/
 /data/staging/<contractor_name>       <- Ein Institutionsname
 /data/staging/<contractor_name>       <- Ein anderer Institutionsname
-
 ```
 
 Das Protokoll funktioniert so, dass Dateien in die entsprechenden Ordner hineingemoved (! NICHT COPIED ! ) werden. Im Falle der DA-WEB gestützten Lösung funktioniert dies automatisch. Der Pfad zu der Staging Area muss später in die ContentBroker-Konfigurationsdatei (siehe unten) eingetragen werden.
@@ -80,8 +78,7 @@ Das Protokoll funktioniert so, dass Dateien in die entsprechenden Ordner hineing
  Die Appliance enthält die Dateien ContentBroker.jar, cbTalk.jar, conf/beans.xml, conf/logback.xml sowie den Ordner jhove. Vorhandene Dateien sollen beim Entpacken durch deren neuere Versionen ersetzt werden!
 * Anpassungen in der config.properties vornehmen. Achtung, bitte abschließende / bei einigen Einträgen beachten und imitieren.
 
-<pre>
-
+```
  cb.serverSocketNumber=4455                                        <- Nur zur internen Kommunikation auf dem Server selbst verwendeter Port
 
  cb.outgoingDirectoryPathPrefix= <- Pfad zum Ausgangsordner Webdav, wenn WebDAV auf dem Server verwendet werden soll>
@@ -91,8 +88,7 @@ Das Protokoll funktioniert so, dass Dateien in die entsprechenden Ordner hineing
 
  jhove.configFile=jhove/conf/jhove.conf                            <- Hier keine manuelle Anpassung nötig
  jhove.tempFolder=jhove                                            <- Hier keine manuelle Anpassung nötig
-
-</pre>
+```
 
 ### Funktionstest und Troubleshooting
 
