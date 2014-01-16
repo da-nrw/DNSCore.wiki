@@ -130,7 +130,8 @@ Tomcat und Webdavserver müssen sich auf der gleichen Maschine befinden, wenn di
 * Installation eines Tomcat-Servers und entsprechende Portkonfigurationen. Achtung: Davis könnte noch den Port 8080 und 8009 (AJP) belegt haben.  
 * Installation der DA-WEB3: https://da-nrw.hki.uni-koeln.de/appliance/daweb3.war 
 * DAWEB3 verwendet dynamische Konfigurationseinstellungen, indem zwingend einige Parameter angegeben werden müssen. Die Datei selbst muss den Namen daweb3_properties.groovy haben und im CLASSPATH des tomcat Servers liegen. Komfortabel zu erreichen, indem die Datei nach Deployment in den Ordner /WEB-INF/classes der Applikation kopiert wird.   
-<pre>
+
+```
 environments {
     production {
                 de.uzk.da.hki.iRodsServer = "<Knoten>"
@@ -142,7 +143,7 @@ environments {
                 de.uzk.da.hki.webdavserver = "<Servername des WebDAVServers>"
     }
 }
-</pre>
+```
 
 * Damit der Port 8080 nicht nach außen freigegeben werden muss, kann ein ProxyPass auf den AJP Port konfiguriert werden. (Analog zu DAVis, siehe dort)
 * Sollte die Applikation nicht starten oder der Login nicht möglich sein, ist wahrscheinlich die Konfigurationsdatei nicht im WEB-INF Verzeichnis.
