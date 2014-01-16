@@ -1,5 +1,3 @@
-# Neues Release (062) der DA-NRW Software Suite
-
 Liebe Administratoren, liebe Betreiber, liebe Interessierte,
 
 wir stellen die Version 0.6.2 Schalksmühle der DA-NRW Software Suite vor!
