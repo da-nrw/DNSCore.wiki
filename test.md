@@ -1,4 +1,4 @@
-beans.xml
+ beans.xml
 	-> beans.xml.node
 	
 	-> beans.xml.full
