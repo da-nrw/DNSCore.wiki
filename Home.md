@@ -1,5 +1,28 @@
 Welcome to the DNSCore wiki!
 
+We have several sources of comprehensive documentation for our project and our codebase.
+For all questions related to the software as such and its usage, consider the primary source of
+documentation which is rolled out directly as part of the source. You'll find it under:
+
+https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/
+
+Here we have several documents:
+
+ https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/administration-troubleshooting.md gives help how to administrate the system.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 [[Release Notes v0.6.2]]
 
 [[Release Notes v0.6.1]]
