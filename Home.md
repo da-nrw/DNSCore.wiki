@@ -20,6 +20,8 @@ Here we have several documents:
 
 * https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/system_configuration.md gives an overview of how to set up the config files so that DNSCore will work in your environment.
 
+* https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/3rdPartyTools.md General information about the use and redistribution of used 3rd party libraries and tools.
+
 Note that under the abovementioned links you'll always find the documentation attached to the master (e.g. snapshot) version.
 
 
