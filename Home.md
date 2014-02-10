@@ -14,6 +14,8 @@ Here we have several documents:
 
 * https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/administration-troubleshooting.md gives help how to administrate the system when errors occur. 
 
+* https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/system_configuration.md gives an overview of how to set up the config files so that DNSCore will work in your environment.
+
 
 
 
