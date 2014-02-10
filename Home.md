@@ -8,9 +8,9 @@ https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/
 
 Here we have several documents:
 
- https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/administration-troubleshooting.md gives help how to administrate the system.
+* https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/administration demonstrates basic concepts necessary to administrate the system
 
-
+* https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/administration-troubleshooting.md gives help how to administrate the system when errors occur. 
 
 
 
