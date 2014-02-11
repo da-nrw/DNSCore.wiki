@@ -10,17 +10,17 @@ https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/
 
 Here we have several documents:
 
-* https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/installation.md If you have an installer downloaded from this site and want to start with a fresh installation or update an existing node to the newest version.
+* [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/installation.md) If you have an installer downloaded from this site and want to start with a fresh installation or update an existing node to the newest version.
 
-* https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/deploy.md If you want to deploy the software yourself and build the source code on your local or on a continuous integration machine.
+* [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/deploy.md) If you want to deploy the software yourself and build the source code on your local or on a continuous integration machine.
 
-* https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/administration demonstrates basic concepts necessary to administrate the system
+* [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/administration.md) demonstrates basic concepts necessary to administrate the system
 
-* https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/administration-troubleshooting.md gives help how to administrate the system when errors occur. 
+* [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/administration-troubleshooting.md) gives help how to administrate the system when errors occur. 
 
-* https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/system_configuration.md gives an overview of how to set up the config files so that DNSCore will work in your environment.
+* [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/system_configuration.md) gives an overview of how to set up the config files so that DNSCore will work in your environment.
 
-* https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/3rdPartyTools.md General information about the use and redistribution of used 3rd party libraries and tools.
+* [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/3rdPartyTools.md) General information about the use and redistribution of used 3rd party libraries and tools.
 
 Note that under the abovementioned links you'll always find the documentation attached to the master (e.g. snapshot) version.
 
