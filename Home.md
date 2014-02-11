@@ -10,9 +10,9 @@ https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/
 
 Here we have several documents:
 
-* [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/installation.md) If you have an installer downloaded from this site and want to start with a fresh installation or update an existing node to the newest version.
+* [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/installation.md) if you have an installer downloaded from this site and want to start with a fresh installation or update an existing node to the newest version.
 
-* [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/deploy.md) If you want to deploy the software yourself and build the source code on your local or on a continuous integration machine.
+* [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/deploy.md) if you want to deploy the software yourself and build the source code on your local or on a continuous integration machine.
 
 * [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/administration.md) demonstrates basic concepts necessary to administrate the system
 
