@@ -71,29 +71,7 @@ Nachdem es im Fedora angekommen ist, müssen die folgenden Daten verifiziert wer
 * Wurden EDM-Metadaten generiert? Sind diese korrekt, d.h. sind im RDF auf den ersten Blick sinnvolle Felder und Werte erkennbar?
 
 
-### RI1 - Publication Rights - Format Restrictions
-
-**testpackage:** BagIt_RIGHT4_divSizeRestr_2012.tgz
-
-* Enthalten sind jeweils eine JPEG, TIF, BMP, PNG, GIF und PDF-Datei.
-* Die Originale haben die Auflösung 1791x2048
-* Dabei sind für die Öffentlichkeit niedrige Auflösungen bei der Vorschaubegrenzung gewählt.
-
-**Ablauf**
-
-* Testpaket per IngestArea einspielen.
-* Paketdurchlauf abwarten
-* Unter eingelieferte Objekte dem Link zu den öffentlichen Derivaten im PresRep folgen.
-
-**Akzeptanzkriterien**
-
-* Das Paket soll im PresRep eingesehen werden können.
-* Es enthält
-** fünf JPGs, die jeweils den Ursprungsformaten zugeordnet werden können.
-** ein PDF
-** Jede dieser Dateien muss eine "niedrige" Auflösung (maximal 480x360px) haben
-
-### DE1 - Deltas Rechteänderung
+### PR1 - Publikationsrechte 
 
 **testpackages:**
 
@@ -167,7 +145,7 @@ Bitte vorher überprüfen, ob das Testpaket an der Kommandozeile richtig entpack
 ### TESTCASE BI3 - Rheinländer Paket - Test mit Realdaten
 
 
-### TESTCASE PR1 - Presentation
+### PR1 - presentation - Presentation
 
 Dieser Test prüft die Bildmanipulation durch imagemagick.
 
@@ -180,6 +158,28 @@ Dieser Test prüft die Bildmanipulation durch imagemagick.
 **Akzeptanzkriterien:**
 
 die Information sind im PR angekommen (TODO - genauere Kriterien festlegen)
+
+### PR2 - presentation Format Restrictions
+
+**testpackage:** BagIt_RIGHT4_divSizeRestr_2012.tgz
+
+* Enthalten sind jeweils eine JPEG, TIF, BMP, PNG, GIF und PDF-Datei.
+* Die Originale haben die Auflösung 1791x2048
+* Dabei sind für die Öffentlichkeit niedrige Auflösungen bei der Vorschaubegrenzung gewählt.
+
+**Ablauf**
+
+* Testpaket per IngestArea einspielen.
+* Paketdurchlauf abwarten
+* Unter eingelieferte Objekte dem Link zu den öffentlichen Derivaten im PresRep folgen.
+
+**Akzeptanzkriterien**
+
+* Das Paket soll im PresRep eingesehen werden können.
+* Es enthält
+** fünf JPGs, die jeweils den Ursprungsformaten zugeordnet werden können.
+** ein PDF
+** Jede dieser Dateien muss eine "niedrige" Auflösung (maximal 480x360px) haben
 
 ### TESTCASE AU1 - Audit Checksummen-Test, hier: Hintergrundprozess konfiguriert und läuft
 
