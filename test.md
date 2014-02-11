@@ -113,12 +113,13 @@ In diesem Test sollen auftretende Probleme mit langen Dateinamen oder Pfaden auf
 Dieser Test ist als Stresstest gedacht, der mögliche Probleme mit dem Threading-Konzept aufdecken soll.
 
 **Ablauf**
-# Ein Paket '''testpackage_klein_und_muss_durchlaufen_public.tgz''' wird insgesamt 4 x 20 mal jeweils unter neuem Namen auf der vm6 eingespielt (testbar per mass1.sh).
+
+1. Ein Paket '''testpackage_klein_und_muss_durchlaufen_public.tgz''' wird insgesamt 4 x 20 mal jeweils unter neuem Namen auf der vm6 eingespielt (testbar per mass1.sh).
 
 **Akzeptanzkriterien**
 
-# Alle Pakete müssen erfolgreich durchlaufen.
-# Niemals während der gesamten Verarbeitung dürfen pro Action-Typ mehr als 3 Threads gleichzeitig laufen (= Status xx2 haben).
+1. Alle Pakete müssen erfolgreich durchlaufen.
+1. Niemals während der gesamten Verarbeitung dürfen pro Action-Typ mehr als 3 Threads gleichzeitig laufen (= Status xx2 haben).
 
 ### TESTCASE BI1 - big - Großes Paket mit vielen kleinen Dateien ==
 
