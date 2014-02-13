@@ -71,7 +71,7 @@ Nachdem es im Fedora angekommen ist, müssen die folgenden Daten verifiziert wer
 * Wurden EDM-Metadaten generiert? Sind diese korrekt, d.h. sind im RDF auf den ersten Blick sinnvolle Felder und Werte erkennbar?
 
 
-### PR1 - Publikationsrechte 
+### RI1 - Publikationsrechte 
 
 **testpackages:**
 
