@@ -46,5 +46,3 @@ Note that under the abovementioned links you'll always find the documentation at
 [[Release Notes v0.5.0]]
 
 [[Release Notes v0.4.0]]
-
-[[test]]
