@@ -6,6 +6,8 @@ documentation which is rolled out directly as part of the source. You'll find it
 
 https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/
 
+For more information on DA-Web Interface refer to https://github.com/da-nrw/DNSCore/blob/master/DAWeb/doc
+
 Here we have several documents:
 
 * [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/installation.md) if you have an installer downloaded from this site and want to start with a fresh installation or update an existing node to the newest version.
