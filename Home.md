@@ -1,7 +1,5 @@
 Welcome to the DNSCore wiki!
 
-[[test]]
-
 We have several sources of comprehensive documentation for our project and our codebase.
 For all questions related to the software as such and its usage, consider the primary source of
 documentation which is rolled out directly as part of the source. You'll find it under:
@@ -48,3 +46,5 @@ Note that under the abovementioned links you'll always find the documentation at
 [[Release Notes v0.5.0]]
 
 [[Release Notes v0.4.0]]
+
+[[test]]
