@@ -22,7 +22,7 @@ Here we have several documents:
 
 * [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/manual_testing_rc.md) to learn more about how our software is beeing tested.
 
-* [click here](https://github.com/da-nrw/DNSCore/blob/master/DaWeb/doc/contentBroker_administration.md) how to administer CB with DA-Web web user interface.  
+* [click here](https://github.com/da-nrw/DNSCore/blob/master/DAWeb/doc/contentBroker_administration.md) how to administer CB with DA-Web web user interface.  
 
 Note that under the abovementioned links you'll always find the documentation attached to the master (e.g. snapshot) version.
 
