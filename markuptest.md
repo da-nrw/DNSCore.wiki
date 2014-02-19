@@ -5,6 +5,8 @@ version in the appropriate source code branch of the release you want to install
 1. Save the file as config.properties.
 1. 
 
+asd
+
       localNode.userAreaRootPath=somewhere/storage/user
      
 
