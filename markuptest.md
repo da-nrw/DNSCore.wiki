@@ -6,7 +6,7 @@ version in the appropriate source code branch of the release you want to install
 1. Replace CONTENTBROKER_ROOT by [somewhere].
 
     
-    localNode.userAreaRootPath=[somewhere]/storage/user
+     localNode.userAreaRootPath=[somewhere]/storage/user
     localNode.ingestAreaRootPath=[somewhere]/storage/ingest
     localNode.workAreaRootPath=[somewhere]/storage/work
     localNode.dipAreaRootPath=[somewhere]/storage/dip
