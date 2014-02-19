@@ -26,6 +26,12 @@ Here we have several documents:
 
 * [click here](https://github.com/da-nrw/DNSCore/blob/master/DAWeb/doc/contentBroker_administration.md) how to administer CB with DA-Web web user interface.  
 
+## Further docs and specs
+* [DIP Specification](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/dip_specification.md)
+* [SIP Specification](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/sip_specification.md)
+* [AIP Specification](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/aip_specification.md)
+
+
 Note that under the abovementioned links you'll always find the documentation attached to the master (e.g. snapshot) version.
 
 
