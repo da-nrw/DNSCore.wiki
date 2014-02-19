@@ -14,7 +14,9 @@ Here we have several documents:
 
 * Presentation of the [Object model](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/object_model.md).
 * Presentation of the [Delta feature](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/the_delta_feature.md).
-
+* [DIP Specification](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/dip_specification.md)
+* [SIP Specification](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/sip_specification.md)
+* [AIP Specification](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/aip_specification.md)
 
 ## Administration
 * [click here](https://github.com/da-nrw/DNSCore/blob/master/DAWeb/doc/contentBroker_administration.md) how to administer CB with DA-Web web user interface.  
@@ -23,10 +25,7 @@ Here we have several documents:
 * [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/administration-troubleshooting.md) to get help how to administrate the system when errors occur. 
 * [Processing Stages](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/processing_stages.md) demonstrates basic concepts necessary to administrate the system
 
-## Further docs and specs
-* [DIP Specification](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/dip_specification.md)
-* [SIP Specification](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/sip_specification.md)
-* [AIP Specification](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/aip_specification.md)
+
 
 ## Development
 * [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/3rdPartyTools.md) to get general information about the use and redistribution of used 3rd party libraries and tools.
