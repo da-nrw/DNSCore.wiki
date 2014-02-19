@@ -4,7 +4,7 @@ can change from time to time and therefore is bound to a specific version of DNS
 version in the appropriate source code branch of the release you want to install.
 1. Save the file as config.properties.
 
-
+## ad
     
       localNode.userAreaRootPath=somewhere/storage/user
      
