@@ -9,7 +9,6 @@ General overview you'll find it under:
 <br>For more information on DA-Web User Interface refer to:
 <br>https://github.com/da-nrw/DNSCore/blob/master/DAWeb/doc
 
-Here we have several documents:
 
 ## General concepts, for all Audiences including End Users
 
