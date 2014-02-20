@@ -12,6 +12,7 @@ Here we have several documents:
 
 ## General concepts, for all Audiences including End Users
 
+* [Ingest and Retrieval](https://github.com/da-nrw/DNSCore/blob/master/DAWeb/doc/manual_ingest_and_retrieval.md).
 * Presentation of the [Object model](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/object_model.md).
 * Presentation of the [Delta feature](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/the_delta_feature.md).
 * [DIP Specification](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/dip_specification.md)
