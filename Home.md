@@ -6,7 +6,7 @@ documentation which is rolled out directly as part of the source.
 
 General overview you'll find it under:
 <br>https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/
-For more information on DA-Web User Interface refer to:
+<br>For more information on DA-Web User Interface refer to:
 <br>https://github.com/da-nrw/DNSCore/blob/master/DAWeb/doc
 
 Here we have several documents:
