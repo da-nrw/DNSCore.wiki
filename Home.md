@@ -10,7 +10,7 @@ General overview you'll find it under:
 <br>https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/
 <br>For more information on DA-Web User Interface refer to:
 <br>https://github.com/da-nrw/DNSCore/blob/master/DAWeb/doc
-All the links below refer to documentation stored in one of these places.
+<br>All the links below refer to documentation stored in one of these places.
 
 ## General concepts, for all Audiences including End Users
 
