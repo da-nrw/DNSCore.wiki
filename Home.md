@@ -4,6 +4,8 @@ We have several sources of comprehensive documentation for our project and our c
 For all questions related to the software as such and its usage, consider the primary source of
 documentation which is rolled out directly as part of the source. 
 
+Before diving into the documentation in the paragraphs below note that documentation about the
+project is stored mainly in to places.
 General overview you'll find it under:
 <br>https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/
 <br>For more information on DA-Web User Interface refer to:
