@@ -52,8 +52,3 @@ at all.
 1. Delete the blocks for the "test" and "development" environments
 1. Fill in the property params. Most of the params being used must have the same values like they've in the adjacent contentbroker
 file "config.properties". 
-1. Put the daweb3.war container from your installer into the tomcat web-apps folder.
-1. Restart your tomcat.
-
-To encode your own DB Password, you could use the command:
-
