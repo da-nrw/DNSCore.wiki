@@ -57,6 +57,3 @@ file "config.properties".
 
 To encode your own DB Password, you could use the command:
 
-<pre>
-groovy de.uzk.hki.da.utils.DESCodec <your_password>
-</Pre>   
