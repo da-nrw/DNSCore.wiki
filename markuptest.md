@@ -46,7 +46,7 @@ at all.
 [here](https://github.com/da-nrw/DNSCore/blob/master/DAWeb/daweb3_properties.groovy.dev).
 1. Save the file as 
 <pre>
-/home/tomcat/.grails/daweb_properties.groovy
+    /home/tomcat/.grails/daweb_properties.groovy
 </pre>
 1. Open it in an editor.
 1. Delete the blocks for the "test" and "development" environments
