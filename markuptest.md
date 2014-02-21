@@ -48,7 +48,4 @@ at all.
 <pre>
     /home/tomcat/.grails/daweb_properties.groovy
 </pre>
-1. Open it in an editor.
-1. Delete the blocks for the "test" and "development" environments
-1. Fill in the property params. Most of the params being used must have the same values like they've in the adjacent contentbroker
-file "config.properties". 
+
