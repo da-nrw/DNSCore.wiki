@@ -33,6 +33,8 @@ General overview you'll find it under:
 * [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/administration-troubleshooting.md) to get help how to administrate the system when errors occur. 
 * [Processing Stages](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/processing_stages.md) demonstrates basic concepts necessary to administrate the system
 * [Audit](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/audit.md) .
+* Overview over the system [components](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/components_connectors.md)
+
 
 
 ### Development
