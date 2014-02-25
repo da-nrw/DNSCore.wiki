@@ -26,9 +26,13 @@ General overview you'll find it under:
 
 
 ### Administration
+#### Installation related
 * [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/getting_started.md) to learn how to set up a node for using DNSCore.
+* [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/preparing_irods_for_dnscore.md) to learn how connect iRODS and DNSCore
+* [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/preparing_fedora_for_dnscore.md) to learn how connect Fedora and DNSCore
+#### Running a node
 * [click here](https://github.com/da-nrw/DNSCore/blob/master/DAWeb/doc/contentBroker_administration.md) how to administer CB with DA-Web web user interface.  
-* [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/installation.md) if you have an installer downloaded from this site and want to start with a fresh installation or update an existing node to the newest version.
+* [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/installation.md) if you want to update your node to a new version of DNSCore
 * [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/system_configuration.md) to get an overview of how to set up the config files so that DNSCore will work in your environment.
 * [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/administration-troubleshooting.md) to get help how to administrate the system when errors occur. 
 * [Processing Stages](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/processing_stages.md) demonstrates basic concepts necessary to administrate the system
