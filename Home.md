@@ -64,9 +64,9 @@ the releases page, follow the source code link for the corresponding version and
 
 
 
+## Other stuff
 
-
-## Release notes of old versions:
+### Release notes of old versions:
 
 * [[Release Notes v0.6.2]]
 * [[Release Notes v0.6.1]]
@@ -75,4 +75,6 @@ the releases page, follow the source code link for the corresponding version and
 * [[Release Notes v0.5.0]]
 * [[Release Notes v0.4.0]]
 
-[[markuptest]]
+### Devs only
+
+* [[markuptest]]
