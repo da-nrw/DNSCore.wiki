@@ -14,6 +14,9 @@ General overview you'll find it under:
 <br>https://github.com/da-nrw/DNSCore/blob/master/DAWeb/doc
 <br>All the links below refer to documentation stored in one of these places.
 
+Note that under the abovementioned links you'll always find the documentation attached to the master (e.g. snapshot) version. In most cases this should be what you need. In rare cases however, you want a documentation artifact that matches the exact state of implementation. In these cases you can go to
+the releases page, follow the source code link for the corresponding version and then search for the document you're after in this special repository snapshot.
+
 ### General concepts, for all Audiences including End Users
 
 * [Ingest and Retrieval](https://github.com/da-nrw/DNSCore/blob/master/DAWeb/doc/manual_ingest_and_retrieval.md).
@@ -52,7 +55,7 @@ General overview you'll find it under:
 * [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/manual_testing_rc.md) to learn more about how our software is beeing tested.
 * [click here](https://github.com/da-nrw/DNSCore/blob/master/DAWeb/doc/deploy.md) for information about deploying DAWeb
 
-Note that under the abovementioned links you'll always find the documentation attached to the master (e.g. snapshot) version.
+
 
 
 
