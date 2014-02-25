@@ -19,7 +19,7 @@ the releases page, follow the source code link for the corresponding version and
 
 ### General concepts, for all Audiences including End Users
 
-* [Ingest and Retrieval](https://github.com/da-nrw/DNSCore/blob/master/DAWeb/doc/manual_ingest_and_retrieval.md). English version. German version will follow soon.
+* [Ingest and Retrieval](https://github.com/da-nrw/DNSCore/blob/master/DAWeb/doc/manual_ingest_and_retrieval.md). A German version will follow soon.
 * Presentation of the [Object model](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/object_model.md).
 * Presentation of the [Delta feature](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/the_delta_feature.md).
 * [DIP](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/dip_specification.md) Specification
