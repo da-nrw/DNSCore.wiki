@@ -29,7 +29,6 @@ General overview you'll find it under:
 
 #### General concepts
 * [Processing Stages](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/processing_stages.md) demonstrates basic concepts necessary to administrate the system
-* [Audit](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/audit.md) .
 * Overview over the system [components](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/components_connectors.md)
 
 #### Installation related
@@ -42,6 +41,7 @@ General overview you'll find it under:
 * [click here](https://github.com/da-nrw/DNSCore/blob/master/DAWeb/doc/contentBroker_administration.md) how to administer CB with DA-Web web user interface.  
 * [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/system_configuration.md) to get an overview of how to set up the config files so that DNSCore will work in your environment.
 * [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/administration-troubleshooting.md) to get help how to administrate the system when errors occur. 
+* [Audit](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/audit.md) .
 
 
 
