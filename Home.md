@@ -33,7 +33,8 @@ the releases page, follow the source code link for the corresponding version and
 #### General concepts
 * [Processing Stages](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/processing_stages.md) demonstrates basic concepts necessary to administrate the system
 * Overview over the system [components](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/components_connectors.md)
-* Overview [format](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/format_module.md) module.
+* Overview of the [format module](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/format_module.md).
+* Overview of the [metadata workflow](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/format_module.md).
 
 #### Installation related
 * [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/getting_started.md) to learn how to set up a node for using DNSCore.
