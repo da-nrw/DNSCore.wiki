@@ -57,6 +57,7 @@ the releases page, follow the source code link for the corresponding version and
 * [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/deploy.md) if you want to deploy the software yourself and build the source code on your local or on a continuous integration machine.
 * [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/manual_testing_rc.md) to learn more about how our software is being tested.
 * [click here](https://github.com/da-nrw/DNSCore/blob/master/DAWeb/doc/deploy.md) for information about deploying DAWeb
+* [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/javadoc.md) if you want to recreate the JavaDoc files and publish them on GitHub Pages
 
 
 
