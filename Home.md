@@ -37,8 +37,9 @@ the releases page, follow the source code link for the corresponding version and
 * Overview of the [metadata workflow](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/metadata_workflow.md).
 
 #### Installation related
+* [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/installation_irods.md) to learn how to set up a iRODS on a DNSCore node.
 * [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/getting_started.md) to learn how to set up a node for using DNSCore.
-* [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/preparing_irods_for_dnscore.md) to learn how connect iRODS and DNSCore
+* [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/installation_irods_cb.md) to learn how connect iRODS and DNSCore
 * [click here](https://github.com/da-nrw/prepscripts/blob/master/README.md) to learn how connect Fedora and DNSCore
 * [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/installation.md) if you want to update your node to a new version of DNSCore
 * [click here](https://github.com/da-nrw/DNSCore/blob/master/ContentBroker/src/main/markdown/setting_up_ci.md) to learn how to set up a machine for continuous integration.
