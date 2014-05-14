@@ -1,7 +1,7 @@
 Dear Users,
 
 from now on, the documentation of the newest version can been found
-## [here](https://github.com/da-nrw/DNSCore) (see bottom of the page),
+## [here](https://github.com/da-nrw/DNSCore) (then scroll down),
 which is simply the starting page of the DNSCore project itself, 
 so it shouldn't lead to big inconveniences.
 
